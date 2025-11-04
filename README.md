@@ -1,37 +1,25 @@
 <div align="center">
-  <h1>🚀 Jobify - Modern Job Search App</h1>
+  <h1>🚀 Jobify - Job Search App</h1>
   <p>A beautiful and modern React Native job search application built with Expo Router</p>
   
-  ![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-  ![Expo](https://img.shields.io/badge/Expo-1B1F23?style=for-the-badge&logo=expo&logoColor=white)
-  ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-  ![Axios](https://img.shields.io/badge/Axios-5A29E4?style=for-the-badge&logo=axios&logoColor=white)
+  
 </div>
+
+## 📸 Screenshots
+![alt text](jobifyss.png)
 
 ---
 
 ## ✨ Features
 
-- 🎨 **Modern UI Design** - Clean, premium blue and black color scheme
 - 🔍 **Job Search** - Search for jobs by keywords and location
 - 📱 **Responsive Design** - Optimized for both iOS and Android
 - 🎯 **Job Details** - View detailed job descriptions, qualifications, and responsibilities
 - 💼 **Popular Jobs** - Browse trending job opportunities
 - 📍 **Nearby Jobs** - Discover jobs in your area
 - 🔄 **Pull to Refresh** - Stay updated with the latest job listings
-- 🎭 **Job Filters Modal** - Filter jobs by type and experience level
 - 📊 **Type-Safe** - Fully typed with TypeScript for better developer experience
 - 🎨 **Custom Fonts** - DM Sans font family for a professional look
-
----
-
-## 📸 Screenshots
-
-<div align="center">
-  <img src="screenshots/home.png" width="250" alt="Home Screen">
-  <img src="screenshots/job-details.png" width="250" alt="Job Details">
-  <img src="screenshots/search.png" width="250" alt="Search">
-</div>
 
 ---
 
@@ -67,7 +55,7 @@
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/jobify.git
+   git clone https://gitlab.com/skp3214/jobify.git
    cd jobify
    ```
 
@@ -100,7 +88,6 @@
 jobify/
 ├── app/                      # App screens (Expo Router)
 │   ├── index.tsx            # Home screen
-│   ├── modal.tsx            # Job filters modal
 │   ├── _layout.tsx          # Root layout
 │   ├── job-details/         # Job details screen
 │   └── search/              # Search results screen
@@ -130,24 +117,6 @@ jobify/
 └── utils/                    # Utility functions
 ```
 
----
-
-## 🎨 Color Palette
-
-```javascript
-{
-  primary: "#0066FF",        // Premium Blue
-  secondary: "#1a1a1a",      // Dark Black
-  tertiary: "#4D94FF",       // Light Blue
-  accent: "#0052CC",         // Deep Blue
-  highlight: "#CCE5FF",      // Very Light Blue
-  white: "#FFFFFF",
-  lightWhite: "#F8F9FA",
-  black: "#000000",
-  gray: "#666666",
-  gray2: "#999999",
-}
-```
 
 ---
 
@@ -169,7 +138,6 @@ Using Expo Router for intuitive navigation:
 - `/` - Home screen
 - `/job-details/[id]` - Dynamic job details
 - `/search/[id]` - Search results
-- `/modal` - Job filters modal
 
 ---
 
@@ -197,25 +165,10 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 ---
 
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
----
-
-## 👨‍💻 Author
-
-**Your Name**
-- GitHub: [@yourusername](https://github.com/yourusername)
-- LinkedIn: [Your LinkedIn](https://linkedin.com/in/yourprofile)
-
----
-
 ## 🙏 Acknowledgments
 
 - [Expo](https://expo.dev) - Amazing development platform
 - [RapidAPI](https://rapidapi.com) - Job data API provider
-- [React Native Community](https://reactnative.dev) - Great resources and community support
 
 ---
 
